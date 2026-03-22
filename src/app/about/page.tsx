@@ -12,7 +12,7 @@ import DetailedServices from '../../components/about/DetailedServices';
 export default function AboutPage() {
   return (
     <main className="min-h-screen">
-      <Navbar activePage="about" />
+      <Navbar /> 
       <AboutHeader />
       <AboutIntro />
       <VisionMission />

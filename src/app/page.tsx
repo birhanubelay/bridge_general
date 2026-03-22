@@ -12,18 +12,26 @@ import ContactSection from '../components/home/ContactSection';
 export default function Home() {
   return (
     <main className="min-h-screen">
-      <Navbar activePage="home" />
+      <Navbar /> 
+      
       <HeroSection />
+      
       <section id="services">
         <ServicesPreview />
       </section>
-      <AboutPreview />
+      
+      <section id="about">
+        <AboutPreview />
+      </section>
+
       <section id="why-choose-us">
         <WhyChooseUs />
       </section>
+
       <section id="contact">
         <ContactSection />
       </section>
+      
       <Footer />
     </main>
   );
