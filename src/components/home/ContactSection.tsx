@@ -71,10 +71,10 @@ const ContactSection: React.FC = () => {
             <div className="flex-1">
               <h4 className="font-bold text-[#1E2B3E] text-xl md:text-2xl mb-2">Phone</h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-2 gap-x-6 text-base md:text-lg text-gray-700 font-medium">
-                <span>+251 904 000 22</span>
-                <span>+251 323 499 50</span>
+                <span>+251 908 400 022</span>
+                <span>+251 932 349 950</span>
                 <span>+251 914 561 658</span>
-                <span>+251 774 924 10</span>
+                <span>+251 977 492 410</span>
               </div>
             </div>
           </div>

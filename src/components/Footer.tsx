@@ -33,7 +33,7 @@ const Footer: React.FC = () => {
             </h3>
             <div className="space-y-2 md:space-y-3 text-sm md:text-base text-slate-300">
               <p>Mekelle, Tigray Region, Ethiopia</p>
-              <p className="font-semibold text-white">+251 11 123 4567</p>
+              <p className="font-semibold text-white">+251 908 400 022</p>
               
               <a 
                 href="mailto:bridgecmt2017@gmail.com" 
