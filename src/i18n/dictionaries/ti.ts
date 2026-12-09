@@ -3,9 +3,10 @@ import type { Dictionary } from "./en";
 // Tigrinya (ትግርኛ). Please have a native speaker review before publishing.
 export const ti: Dictionary = {
   meta: {
-    title: "ብሪጅ ጀነራል ኢንጂነሪንግ",
+    siteName: "ብሪጅ ጀነራል ኢንጂነሪንግ ኮንሰልታንት",
+    title: "ብሪጅ ጀነራል ኢንጂነሪንግ ኮንሰልታንት | መቐለ፣ ኢትዮጵያ",
     description:
-      "ኣብ ኢትዮጵያ ልዕልና ምህንድስና፦ ዲዛይን ስትራክቸር፣ ፕላን ከተማ፣ GIS ን ምሕደራ ፕሮጀክትን ናይ ምኽሪ ኣገልግሎታት ካብ መቐለ።",
+      "ብሪጅ ጀነራል ኢንጂነሪንግ ኮንሰልታንት ኣብ መቐለ፣ ትግራይ፣ ኢትዮጵያ፦ ንህንጻታት፣ ንድልድላትን ንመሰረተ ልምዓትን ዲዛይን ስትራክቸር፣ ምሕደራ ፕሮጀክትን ናይ ምህንድስና ምኽርን።",
     aboutTitle: "ብዛዕባና",
     aboutDescription:
       "ብሪጅ ጀነራል ኢንጂነሪንግ ኮንሰልታንት ኣብ መቐለ፣ ኢትዮጵያ ዝርከብ ናይ ብዙሓት ዓውድታት ምህንድስናን ፕላን ከተማን ኣማኻሪ ትካል እዩ።",
@@ -21,6 +22,7 @@ export const ti: Dictionary = {
     logoAlt: "ኣርማ ብሪጅ ጀነራል ኢንጂነሪንግ",
   },
   hero: {
+    location: "መቐለ፣ ትግራይ፣ ኢትዮጵያ",
     titleLine1: "ብሓድሽ ምህዞ ምህንድስና",
     titleLine2: "ልዕልና ንሃንጽ",
     subtitle:

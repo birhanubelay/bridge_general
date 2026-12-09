@@ -67,6 +67,9 @@ const HeroSection = ({ dict }: { dict: Dictionary["hero"] }) => {
       <div className="absolute inset-0 z-[11] bg-black/60"></div>
 
       <div className="relative z-[20] max-w-[1400px] w-full text-center px-6">
+        <p className="text-sm sm:text-base md:text-lg font-semibold uppercase tracking-[0.2em] text-orange-300 mb-4 md:mb-6">
+          {dict.location}
+        </p>
         <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold mb-6 md:mb-8 leading-tight">
           {dict.titleLine1} <br className="hidden md:block" /> {dict.titleLine2}
         </h1>

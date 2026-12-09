@@ -21,15 +21,9 @@ Open http://localhost:3000. You are redirected to `/en`, `/am` or `/ti` based on
 
 All page text lives in these three files. To change a sentence, edit it in each file. TypeScript reports an error if a language file is missing a piece of text that English has.
 
-## Settings for deployment
+## Site address
 
-Set this environment variable in your hosting provider (for example Vercel → Project → Settings → Environment Variables):
-
-```
-NEXT_PUBLIC_SITE_URL=https://your-real-domain.com
-```
-
-It is used for the sitemap (`/sitemap.xml`), `robots.txt`, and the language links that tell search engines which page is which language.
+The live address `https://bridgegeneral.com` is set in `src/i18n/config.ts` (`siteUrl`). It is used for canonical links, the language links that tell search engines which page is which language, the sitemap (`/sitemap.xml`) and `robots.txt`.
 
 ## Images
 

@@ -3,9 +3,10 @@ import type { Dictionary } from "./en";
 // Amharic (አማርኛ). Please have a native speaker review before publishing.
 export const am: Dictionary = {
   meta: {
-    title: "ብሪጅ ጀነራል ኢንጂነሪንግ",
+    siteName: "ብሪጅ ጀነራል ኢንጂነሪንግ ኮንሰልታንት",
+    title: "ብሪጅ ጀነራል ኢንጂነሪንግ ኮንሰልታንት | መቀሌ፣ ኢትዮጵያ",
     description:
-      "በኢትዮጵያ የምህንድስና ልህቀት፦ የስትራክቸር ዲዛይን፣ የከተማ ፕላን፣ ጂአይኤስ (GIS) እና የፕሮጀክት አስተዳደር የማማከር አገልግሎቶች ከመቀሌ።",
+      "ብሪጅ ጀነራል ኢንጂነሪንግ ኮንሰልታንት በመቀሌ፣ ትግራይ፣ ኢትዮጵያ፦ ለሕንፃዎች፣ ለድልድዮች እና ለመሠረተ ልማት የስትራክቸር ዲዛይን፣ የፕሮጀክት አስተዳደር እና የምህንድስና ማማከር አገልግሎቶች።",
     aboutTitle: "ስለ እኛ",
     aboutDescription:
       "ብሪጅ ጀነራል ኢንጂነሪንግ ኮንሰልታንት ኃ.የተ.የግ.ማ. መቀሌ፣ ኢትዮጵያ የሚገኝ የበርካታ ዘርፎች የምህንድስና እና የከተማ ፕላን አማካሪ ድርጅት ነው።",
@@ -21,6 +22,7 @@ export const am: Dictionary = {
     logoAlt: "የብሪጅ ጀነራል ኢንጂነሪንግ አርማ",
   },
   hero: {
+    location: "መቀሌ፣ ትግራይ፣ ኢትዮጵያ",
     titleLine1: "በምህንድስና ፈጠራ",
     titleLine2: "ልህቀትን እንገነባለን",
     subtitle:

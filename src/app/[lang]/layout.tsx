@@ -42,12 +42,13 @@ export async function generateMetadata({ params }: LayoutProps): Promise<Metadat
 
   return {
     metadataBase: new URL(siteUrl),
-    title: { default: meta.title, template: `%s | ${meta.title}` },
+    title: { default: meta.title, template: `%s | ${meta.siteName}` },
     description: meta.description,
     alternates: alternatesFor(lang, ""),
     openGraph: {
       type: "website",
-      siteName: meta.title,
+      siteName: meta.siteName,
+      url: `/${lang}`,
       title: meta.title,
       description: meta.description,
       locale: ogLocales[lang],

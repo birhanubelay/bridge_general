@@ -1,8 +1,9 @@
 export const en = {
   meta: {
-    title: "Bridge General Engineering",
+    siteName: "Bridge General Engineering Consultant",
+    title: "Bridge General Engineering Consultant | Mekelle, Ethiopia",
     description:
-      "Engineering excellence in Ethiopia: structural design, urban planning, GIS and project management consulting from Mekelle.",
+      "Bridge General Engineering Consultant in Mekelle, Tigray, Ethiopia: structural design, project management and engineering consulting for buildings, bridges and infrastructure.",
     aboutTitle: "About Us",
     aboutDescription:
       "Bridge General Engineering Consultant PLC is a multidisciplinary engineering and urban planning consulting firm based in Mekelle, Ethiopia.",
@@ -18,6 +19,7 @@ export const en = {
     logoAlt: "Bridge General Engineering logo",
   },
   hero: {
+    location: "Mekelle, Tigray, Ethiopia",
     titleLine1: "Building Excellence Through",
     titleLine2: "Engineering Innovation",
     subtitle:

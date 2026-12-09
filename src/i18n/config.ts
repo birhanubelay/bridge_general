@@ -31,8 +31,8 @@ export function isLocale(value: string): value is Locale {
   return (locales as readonly string[]).includes(value);
 }
 
-/** Public address of the deployed site. Set NEXT_PUBLIC_SITE_URL in your hosting settings. */
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+/** Public address of the live site, used for canonical links, hreflang, the sitemap and robots.txt. */
+export const siteUrl = "https://bridgegeneral.com";
 
 /** Canonical and alternate-language links for a page path such as "" or "/about". */
 export function alternatesFor(locale: Locale, path: string) {
