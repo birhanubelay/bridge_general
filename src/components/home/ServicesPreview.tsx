@@ -1,18 +1,18 @@
-"use client";
 import React from "react";
 import { FaBuilding, FaClipboardList } from "react-icons/fa";
 import { MdOutlineLightbulb } from "react-icons/md";
+import type { Dictionary } from "@/i18n/dictionaries";
 
-const ServicesPreview: React.FC = () => (
+const ServicesPreview = ({ dict }: { dict: Dictionary["services"] }) => (
   <section id="services" className="py-16 md:py-24 px-4 bg-white max-w-[1600px] mx-auto overflow-hidden transition-all">
     
     <div className="text-center px-4 mb-16 md:mb-24">
       
       <h2 className="text-4xl sm:text-6xl lg:text-7xl font-bold mb-6 text-[#1E2B3E] leading-tight tracking-tight">
-        Our Services
+        {dict.title}
       </h2>
       <p className="text-xl sm:text-2xl lg:text-3xl text-gray-500 font-light max-w-4xl mx-auto leading-relaxed">
-        Comprehensive Engineering Solutions for Modern Infrastructure
+        {dict.subtitle}
       </p>
     </div>
 
@@ -29,10 +29,10 @@ const ServicesPreview: React.FC = () => (
           
           <div className="mt-12 md:mt-16">
             <h3 className="font-bold text-2xl md:text-3xl lg:text-4xl mb-4 md:mb-6 text-[#1E2B3E]">
-                Structural Design
+                {dict.items[0].title}
             </h3>
             <p className="text-base md:text-xl lg:text-2xl text-gray-600 leading-relaxed font-light">
-              Advanced structural engineering and analysis for buildings, bridges, and infrastructure projects.
+              {dict.items[0].desc}
             </p>
           </div>
         </div>
@@ -44,10 +44,10 @@ const ServicesPreview: React.FC = () => (
           
           <div className="mt-12 md:mt-16">
             <h3 className="font-bold text-2xl md:text-3xl lg:text-4xl mb-4 md:mb-6">
-              <span className="text-orange-500">Project Management</span>
+              <span className="text-orange-500">{dict.items[1].title}</span>
             </h3>
             <p className="text-base md:text-xl lg:text-2xl text-gray-600 leading-relaxed font-light">
-              Full-cycle project management from planning to execution, ensuring timely delivery and quality control.
+              {dict.items[1].desc}
             </p>
           </div>
         </div>
@@ -59,10 +59,10 @@ const ServicesPreview: React.FC = () => (
           
           <div className="mt-12 md:mt-16">
             <h3 className="font-bold text-2xl md:text-3xl lg:text-4xl mb-4 md:mb-6 text-[#1E2B3E]">
-                Engineering Consulting
+                {dict.items[2].title}
             </h3>
             <p className="text-base md:text-xl lg:text-2xl text-gray-600 leading-relaxed font-light">
-              Expert technical consultation for complex engineering challenges and detailed feasibility studies.
+              {dict.items[2].desc}
             </p>
           </div>
         </div>

@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Bridge General Engineering website
 
-## Getting Started
+Next.js website for Bridge General Engineering Consultant PLC, available in English, Amharic (አማርኛ) and Tigrinya (ትግርኛ).
 
-First, run the development server:
+## Run it locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. You are redirected to `/en`, `/am` or `/ti` based on your browser language (or the language you last picked in the switcher).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Languages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Language | Address | Text file |
+| --- | --- | --- |
+| English | `/en` | `src/i18n/dictionaries/en.ts` |
+| Amharic | `/am` | `src/i18n/dictionaries/am.ts` |
+| Tigrinya | `/ti` | `src/i18n/dictionaries/ti.ts` |
 
-## Learn More
+All page text lives in these three files. To change a sentence, edit it in each file. TypeScript reports an error if a language file is missing a piece of text that English has.
 
-To learn more about Next.js, take a look at the following resources:
+## Settings for deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Set this environment variable in your hosting provider (for example Vercel → Project → Settings → Environment Variables):
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+NEXT_PUBLIC_SITE_URL=https://your-real-domain.com
+```
 
-## Deploy on Vercel
+It is used for the sitemap (`/sitemap.xml`), `robots.txt`, and the language links that tell search engines which page is which language.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Images
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Photos in `public/images` are WebP files sized for the web (max 1920 px wide). When adding new photos, resize and convert them first, for example on https://squoosh.app, and keep each file under about 400 KB.

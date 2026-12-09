@@ -1,16 +1,16 @@
-"use client";
 import React from "react";
 import { FaUsers, FaAward } from "react-icons/fa";
 import { MdOutlineBolt } from "react-icons/md";
+import type { Dictionary } from "@/i18n/dictionaries";
 
-const WhyChooseUs: React.FC = () => (
+const WhyChooseUs = ({ dict }: { dict: Dictionary["why"] }) => (
   <section id="why-choose-us" className="relative bg-white py-16 md:py-28 px-4 max-w-[1600px] mx-auto overflow-hidden transition-all">
 
     <div className="absolute top-0 left-10 right-10 h-[1px] bg-gray-100 hidden md:block"></div>
 
     <div className="text-center mb-16 md:mb-24 px-6">
       <h2 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-[#1E2B3E] tracking-tight">
-        Why Choose Us
+        {dict.title}
       </h2>
       <div className="h-1.5 w-20 bg-orange-500 mx-auto mt-4 rounded-full"></div>
     </div>
@@ -26,10 +26,10 @@ const WhyChooseUs: React.FC = () => (
 
           <div className="flex-1">
             <p className="text-xl md:text-3xl font-bold text-orange-500 mb-1 md:mb-2">
-              Expert Team
+              {dict.items[0].title}
             </p>
             <p className="text-sm md:text-xl text-gray-700 leading-relaxed font-light">
-              Highly qualified engineers with extensive industry experience.
+              {dict.items[0].desc}
             </p>
           </div>
         </div>
@@ -43,10 +43,10 @@ const WhyChooseUs: React.FC = () => (
 
           <div className="flex-1">
             <p className="text-xl md:text-3xl font-bold text-orange-500 mb-1 md:mb-2">
-              Quality Standards
+              {dict.items[1].title}
             </p>
             <p className="text-sm md:text-xl text-gray-600 leading-relaxed font-light">
-              Commitment to international quality and safety standards.
+              {dict.items[1].desc}
             </p>
           </div>
         </div>
@@ -60,10 +60,10 @@ const WhyChooseUs: React.FC = () => (
 
           <div className="flex-1">
             <p className="text-xl md:text-3xl font-bold text-orange-500 mb-1 md:mb-2">
-              Innovation
+              {dict.items[2].title}
             </p>
             <p className="text-sm md:text-xl text-gray-700 leading-relaxed font-light">
-              Cutting-edge engineering solutions using latest technology.
+              {dict.items[2].desc}
             </p>
           </div>
         </div>
