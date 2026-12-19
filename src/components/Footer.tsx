@@ -56,7 +56,7 @@ const Footer = ({ lang, dict, nav }: FooterProps) => {
 
             <div className="flex space-x-5 mt-6 md:mt-8">
               <a
-                href="https://web.facebook.com/profile.php?id=61584107961876"
+                href="https://web.facebook.com/profile.php?id=61585804140539"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
@@ -73,7 +73,7 @@ const Footer = ({ lang, dict, nav }: FooterProps) => {
               >
                 <FaTwitter size={22} className="md:w-7 md:h-7" />
               </a>
-              <a href="#" aria-label="LinkedIn" className="hover:text-orange-400 transition-transform hover:-translate-y-1">
+              <a href="https://www.linkedin.com/company/bridge-general-engineering-consultant/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="hover:text-orange-400 transition-transform hover:-translate-y-1">
                 <FaLinkedin size={22} className="md:w-7 md:h-7" />
               </a>
             </div>
